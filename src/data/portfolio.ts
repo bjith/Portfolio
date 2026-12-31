@@ -259,10 +259,10 @@ export const portfolioData: PortfolioData = {
       focus: 'Focus: REST API integration, type-safe frontend code, and interactive data-driven UI.',
       tech: ['TypeScript', 'Tailwind CSS', 'HTML', 'CSS', 'JavaScript', 'TVmaze API'],
       artwork: 'episodic',
-      image: '', // [ADD HERE] e.g., "/images/episodic.png"
+      image: '/public/projects/episodic-thumbnail@3x.png', // [ADD HERE] e.g., "/images/episodic.png"
       imageAlt: 'Screenshot of the Episodic TV series discovery web app',
       liveUrl: '', // [ADD HERE] Live demo URL
-      githubUrl: '', // [ADD HERE] GitHub repository URL
+      githubUrl: 'https://github.com/bjith/Episodic-Ts_Project', // [ADD HERE] GitHub repository URL
     },
     {
       id: 'smartdustbin',
@@ -279,7 +279,7 @@ export const portfolioData: PortfolioData = {
       focus: 'Focus: Designing intuitive user flows in Figma and bridging hardware status with mobile UI.',
       tech: ['Figma', 'Flutter', 'ESP32', 'Embedded C', 'Ultrasonic Sensors'],
       artwork: 'smartdustbin',
-      image: '', // [ADD HERE] e.g., "/images/smartdustbin.png"
+      image: '/public/projects/smart-dustbin-thumbnail@3x.png', // [ADD HERE] e.g., "/images/smartdustbin.png"
       imageAlt: 'Figma UI screens for the SmartDustbin academic app project',
       liveUrl: '', // [ADD HERE] Figma prototype or demo URL
       githubUrl: '', // [ADD HERE] GitHub repository URL
@@ -299,7 +299,7 @@ export const portfolioData: PortfolioData = {
       focus: 'Focus: Component-based React architecture, marketplace workflows, and interactive messaging.',
       tech: ['React'],
       artwork: 'books',
-      image: '', // [ADD HERE] e.g., "/images/trade-my-tales.png"
+      image: '/public/projects/trademytales-sharp@3x.png', // [ADD HERE] e.g., "/images/trade-my-tales.png"
       imageAlt: 'Screenshot of the Trade My Tales used book marketplace',
       liveUrl: '', // [ADD HERE] Live demo URL
       githubUrl: '', // [ADD HERE] GitHub repository URL
@@ -369,7 +369,7 @@ export const portfolioData: PortfolioData = {
       degree: 'Higher Secondary Education',
       institution: 'Govt. Rajas Higher Secondary School',
       location: 'Kottakkal, Kerala',
-      period: '', // [ADD HERE] e.g., "2020 – 2022"
+      period: '2020-2022', // [ADD HERE] e.g., "2020 – 2022"
       score: '', // [ADD HERE] e.g., "Percentage / Stream"
     },
   ],
